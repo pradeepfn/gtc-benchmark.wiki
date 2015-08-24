@@ -6,3 +6,5 @@
 ### Stampede Pre-requisites
 
 netcdf install 
+
+`module load netcdf/4.3.2`
