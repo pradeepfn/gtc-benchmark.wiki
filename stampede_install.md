@@ -8,3 +8,11 @@
 netcdf install 
 
 `module load netcdf/4.3.2`
+ module save gtcenv
+
+
+### debug environment
+
+* Use [idev](https://portal.tacc.utexas.edu/software/idev) tool to create interactive session.
+     `idev -m 30`
+* Use login node to compile the code
