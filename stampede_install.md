@@ -33,3 +33,5 @@ make
 
 DDT parallel debugged available on Stampede cluster. 
 
+Read the [debugging instructions](https://portal.tacc.utexas.edu/software/ddt) guide.
+
