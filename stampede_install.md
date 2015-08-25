@@ -22,3 +22,14 @@ make
 * Use [idev](https://portal.tacc.utexas.edu/software/idev) tool to create interactive session.  
      `idev -m 30`
 * Use login node to compile the code
+
+-----------
+
+### Debug tools
+
+1. DDT (not free)
+2. Totalview (not free)
+
+
+DDT parallel debugged available on Stampede cluster. 
+
