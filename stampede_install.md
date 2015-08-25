@@ -11,6 +11,12 @@ netcdf install
  module save gtcenv
 
 
+### compile code
+
+module restore gtcenv
+make clean
+make
+
 ### debug environment
 
 * Use [idev](https://portal.tacc.utexas.edu/software/idev) tool to create interactive session.
