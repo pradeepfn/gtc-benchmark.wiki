@@ -13,9 +13,9 @@ netcdf install
 
 ### compile code
 
-module restore gtcenv
-make clean
-make
+module restore gtcenv 
+make clean 
+make 
 
 ### debug environment
 
