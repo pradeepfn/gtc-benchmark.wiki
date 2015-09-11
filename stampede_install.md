@@ -35,3 +35,10 @@ DDT parallel debugged available on Stampede cluster.
 
 Read the [debugging instructions](https://portal.tacc.utexas.edu/software/ddt) guide.
 
+### Fortran and C binding
+
+It turns out that, ifortran and icc compilers follows ISO C binding. So, 
+
+type(c_ptr) function alloc(vsize, varname, pid, cmtsize) bind(C)
+
+bind(C) part is very important in the intel environment.
